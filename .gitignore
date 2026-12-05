@@ -1,0 +1,16 @@
+# 构建产物
+build/
+*.apk
+*.apk.idsig
+
+# 签名（请用你自己的）
+*.keystore
+*.jks
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 原生库（用 ./fetch-deps.sh 下载）
+libs/jni/
